@@ -13,7 +13,7 @@ Neste portfólio, você pode explorar o código, abrir uma demonstração e conf
 | Projeto | O que ele entrega | Explore o resultado |
 | :--- | :--- | :--- |
 | [CoreOps NOC Dashboard](https://github.com/CelsoKaiqueSil/coreops-noc-dashboard) | Disponibilidade, incidentes e priorização operacional, com conciliação e qualidade dos dados. | [Dashboard ao vivo](https://celsokaiquesil.github.io/coreops-noc-dashboard/) · [Excel](https://github.com/CelsoKaiqueSil/coreops-noc-dashboard/raw/refs/heads/main/docs/examples/coreops_weekly_demo.xlsx) |
-| [Service Desk Analytics](https://github.com/CelsoKaiqueSil/service-desk-analytics) | SLA, backlog e tempos de atendimento, com visão executiva e detalhe por chamado. | [Excel com indicadores](https://github.com/CelsoKaiqueSil/service-desk-analytics/raw/refs/heads/main/docs/examples/service_desk.xlsx) |
+| [Service Desk Analytics](https://github.com/CelsoKaiqueSil/service-desk-analytics) | Por que o SLA caiu e o que fazer: 12 meses de chamados, com indicadores, estudo e modelo de Power BI. | [Estudo](https://github.com/CelsoKaiqueSil/service-desk-analytics/blob/main/docs/ANALISE.md) · [Excel com indicadores](https://github.com/CelsoKaiqueSil/service-desk-analytics/raw/refs/heads/main/docs/examples/service_desk.xlsx) |
 | [Zabbix Reporting Pipeline](https://github.com/CelsoKaiqueSil/zabbix-reporting-pipeline) | Métricas de CPU, memória e tráfego consolidadas em relatórios rastreáveis. | [Relatório Excel](https://github.com/CelsoKaiqueSil/zabbix-reporting-pipeline/raw/refs/heads/main/docs/examples/zabbix_report.xlsx) |
 | [FortiView Excel Automation](https://github.com/CelsoKaiqueSil/fortiview-excel-automation) | Atualização recorrente de planilhas, sem duplicidades, com backup e histórico de alterações. | [Planilha de exemplo](https://github.com/CelsoKaiqueSil/fortiview-excel-automation/raw/refs/heads/main/docs/examples/traffic_weekly.xlsx) |
 
@@ -42,13 +42,13 @@ Neste portfólio, você pode explorar o código, abrir uma demonstração e conf
 [![Service Desk Analytics](assets/projects/service-desk.png)](https://github.com/CelsoKaiqueSil/service-desk-analytics)
 
 - **Problema:** avaliar prazos e backlog sem contar chamados repetidos ou tratar dados ausentes como SLA cumprido.
-- **Entrega:** relatório executivo, detalhamento dos chamados e métricas de média, mediana e P90.
+- **Entrega:** estudo com recomendações, relatório em Excel e modelo estrela, sobre 2.635 chamados fictícios.
 - **Tecnologias:** Python, Pandas, Excel, Power BI e DAX.
 
 [Ver código e metodologia](https://github.com/CelsoKaiqueSil/service-desk-analytics) ·
 [Explorar modelo Power BI](https://github.com/CelsoKaiqueSil/service-desk-analytics/tree/main/powerbi)
 
-O modelo Power BI aguarda homologação no Desktop. As prévias publicadas são geradas em Python, não capturas do Power BI.
+O modelo Power BI aguarda homologação no Desktop. As imagens publicadas são geradas em Python.
 
 </details>
 
