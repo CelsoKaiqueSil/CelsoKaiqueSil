@@ -28,9 +28,10 @@ Neste portfólio, você pode explorar o código, abrir uma demonstração e conf
 
 - **Problema:** eventos repetidos, inventário inconsistente e dificuldade de priorizar incidentes.
 - **Entrega:** ETL com normalização, deduplicação e matching, conectado a dashboard, Excel e análise exploratória.
-- **Tecnologias:** Python, Pandas, SQL, PostgreSQL e JavaScript.
+- **Tecnologias:** Python, Pandas, PySpark, SQL, PostgreSQL e JavaScript.
 
 [Ver código](https://github.com/CelsoKaiqueSil/coreops-noc-dashboard) ·
+[Versão em PySpark](https://github.com/CelsoKaiqueSil/coreops-noc-dashboard/blob/main/databricks/coreops_pyspark.ipynb) ·
 [Abrir dashboard](https://celsokaiquesil.github.io/coreops-noc-dashboard/) ·
 [Conferir estudo e evidências](https://github.com/CelsoKaiqueSil/coreops-noc-dashboard/blob/main/docs/IMPACT_EVIDENCE.md)
 
@@ -84,7 +85,7 @@ O exemplo público não acessa um firewall real nem envia arquivos para SharePoi
 
 ## Competências aplicadas
 
-**Análise e preparação:** Python, Pandas, SQL, qualidade dos dados e análise exploratória.
+**Análise e preparação:** Python, Pandas, PySpark, SQL, qualidade dos dados e análise exploratória.
 
 **Indicadores e visualização:** Power BI, DAX, Excel, SLA, backlog e disponibilidade.
 
